@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="az">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zona Tracker Dashboard</title>
+    <link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Zona Tracker Dashboard</h1>
+        <div class="controls">
+            <div class="zone-controls">
+                <h2>Zona Çək</h2>
+                <button id="clearZone">Təmizlə</button>
+                <button id="saveZone">Saxla</button>
+            </div>
+            <div class="video-controls">
+                <h2>Video Yüklə</h2>
+                <input type="file" id="videoUpload" accept="video/*">
+                <button id="processVideo">Emal Et</button>
+            </div>
+        </div>
+        <div class="video-container">
+            <canvas id="videoCanvas"></canvas>
+            <video id="outputVideo" controls style="display: none;"></video>
+        </div>
+        <div class="report-controls">
+            <h2>Report</h2>
+            <button id="downloadReport" style="display: none;">Reportu Yüklə</button>
+            <div id="reportPreview" style="display: none;">
+                <table id="reportTable">
+                    <thead>
+                        <tr>
+                            <th>Track ID</th>
+                            <th>Daxil Olma Vaxtı</th>
+                            <th>Çıxma Vaxtı</th>
+                            <th>Status</th>
+                        </tr>
+                    </thead>
+                    <tbody id="reportBody"></tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+    <script src="/static/js/script.js"></script>
+</body>
+</html>
